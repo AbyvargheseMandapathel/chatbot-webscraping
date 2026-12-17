@@ -1,14 +1,17 @@
 # chatbot-webscraping
 
+> CSS project: chatbot-webscraping
+
 ## About
 
-No description has been written yet.
+This is a CSS project. A fuller description still needs to be written by the owner.
+
+## Tech stack
 
 - **Main language:** CSS
-- **Origin:** This is an original repository.
-- **Last updated:** 2023-05-14
+- **Key dependencies:** ﻿absl-py, asgiref, astunparse, cachetools, certifi, charset-normalizer, click, colorama, Django, flatbuffers, gast, google-auth
 
-## Files
+## Project structure
 
 - `assets/`
 - `chat/`
@@ -18,6 +21,17 @@ No description has been written yet.
 - `media/`
 - `requirements.txt`
 
+## Getting started
+
+```bash
+pip install -r requirements.txt
+python manage.py runserver
+```
+
 ## Status
 
-Work in progress. Add setup and usage steps here once they are confirmed.
+Last updated 2026-12-17.
+
+## License
+
+No license file yet.
